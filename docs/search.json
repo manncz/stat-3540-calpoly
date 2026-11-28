@@ -8791,5 +8791,61 @@
     "title": "Activity 11: Questionnaire Writing",
     "section": "Questionnaire Design",
     "text": "Questionnaire Design\nNow, let’s put this all together into an actual questionnaire!\n3 Follow the guidelines from Chapter 7 of the textbook to order and group your questions appropriately as a full questionnaire.\n\nWrite your questionnaire using this template. (see example below to help understand the template)\nYou will submit this as a separate document on Canvas.\nYou can assume the questionnaire will be taken ONLINE, so you are writing instructions for “coding” the survey up on the computer.\n\nHere is a full example of what a questionnaire might look like with instructions for coding it online.\n\nAfter break we will do peer revisions and “code” the survey – i.e. make it an online survey – using Qualtrics\nIt should be clear when questions should be grouped together on a page, versus on separate pages, as well as if there should be any skip logic."
+  },
+  {
+    "objectID": "3-activities/main-version/11.3-activity-questions-iii.html",
+    "href": "3-activities/main-version/11.3-activity-questions-iii.html",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "",
+    "text": "Warning\n\n\n\n\nSubmit via CANVAS.\nDelete any extraneous instructions (like this box) before submission. You will be deducted points from now on if you do not follow this instruction!\nYou do not need to do any R coding for this activity, I would recommend that you use the Word template.\nBut you are welcome to use the quarto template as always! 11.3-activity-questions-iii.qmd\n\nNOTE however that you will need to refer to the instructions for photos and some links!\nWe will be continuing to build upon your work in Activity 11 Part 2. You might want to refer to information there!"
+  },
+  {
+    "objectID": "3-activities/main-version/11.3-activity-questions-iii.html#peer-review",
+    "href": "3-activities/main-version/11.3-activity-questions-iii.html#peer-review",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Peer Review",
+    "text": "Peer Review\nOn Canvas, you have been assigned to another group (or individual’s) questionnaire to review. Follow the directions on Canvas to view their questionnaire.\n\nFirst, read through their full questionnaire and write 1-3 comments or suggestions related to the full question order (based on Chapter 7 guidelines).\nThen, provide detailed feedback on 4 of their questions. Use the direct editing / suggesting view in Canvas.\n\nYou don’t need to write anything here, just leave your feedback on Canvas."
+  },
+  {
+    "objectID": "3-activities/main-version/11.3-activity-questions-iii.html#make-your-survey-online",
+    "href": "3-activities/main-version/11.3-activity-questions-iii.html#make-your-survey-online",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Make Your Survey Online",
+    "text": "Make Your Survey Online\nQualtrics is a software platform that allows industry and researchers to create and administer surveys.\n\nCode Survey\nGive it a shot creating your survey!\n\nAll group members will use your normal Cal Poly login to log into the Cal Poly Qualtrics account.\nTake a second to explore!\nHave one of your group members select “Create a New Project” in the lower left corner of the home page.\nUnder “From scratch”, choose “Survey” as the type of project you want to create:  and click “Get Started”\nChoose a reasonable name for your survey.\nYou should see a page like the one in the in-class slides that has a default question block and question started for you.\nShare the survey project with all of your group members!\n\nNavigate to the Projects page \nSelect the three dots \\(\\cdots\\) to the far right of your survey and choose “Collaborate” \nAdd your group member’s @calpoly.edu email addresses as collaborators.\n\nGet building! Code up at least 6 (six) of the questions you wrote for your questionnaire, including…\n\nat least two different blocks (pages) of questions\nboth open and closed-ended question types\nyour intro page and “thank you” pages\n\nPreview your survey using the button at the top right corner of the project window. Make edits as needed.\nShare your survey with us! Paste the link to your preview in the “Submission” box below. Make sure you make the preview link “public” as shown in the images below.\n\n\n\n\n\n\n\n\n\n\n\nTipSubmission\n\n\n\nLink to survey preview:\n\n\n\n\nExplore Panel\nYou won’t be administering this survey, but I want you to see what the online panels look like.\n\nWithin your survey page, navigate to Distributions rather than Survey.\nOn the first page that you get to, note the options you have, but choose Online Panel \nClick Create panel\nNavigate the panel creation pages to answer the questions below:\n\n\n\n\n\n\n\nTipSubmission\n\n\n\n\nWhat are the five nations that Qualtrics provides pre-made representative panels on?\nHow much would it cost to administer a survey with a sample size of 200 responses that would be representative of U.S. full time employees, assuming that your survey is 8 minutes long and you expect 40% of respondents who start to actually finish your survey. (leave all unmentioned options with the default)\nWhat question does Qualtrics use to determine the age categories for the quotas?\nCould I administer a survey in Arabic in Egypt if that was my target population?"
+  },
+  {
+    "objectID": "3-activities/main-version/11.3-activity-questions-iii.html#compare-to-experts",
+    "href": "3-activities/main-version/11.3-activity-questions-iii.html#compare-to-experts",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Compare to Experts",
+    "text": "Compare to Experts\nThe actual instrument that Dr. Rashida Crutchfield and Dr. Jen Maguire designed and implemented in the 2017 CSU Basic Needs study is published online.\nIt is on pp. 20-40 of this Instrument Report.\nReview the instrument they used and write a couple of sentences reflecting:\n\nWhat did they do in their instrument that you hadn’t thought of?\nWhat do you think are the strengths and weaknesses of this instrument based on what we have learned and from your perspective as part of their target population!\n\nNote: This instrument is almost 10 years old! These researchers note that understanding of how to measure housing and food insecurity has been further developed, so newer instruments would have some changes."
+  },
+  {
+    "objectID": "3-activities/instructions/11.3-activity-questions-iii.html",
+    "href": "3-activities/instructions/11.3-activity-questions-iii.html",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "",
+    "text": "Warning\n\n\n\n\nSubmit via CANVAS.\nDelete any extraneous instructions (like this box) before submission. You will be deducted points from now on if you do not follow this instruction!\nYou do not need to do any R coding for this activity, I would recommend that you use the Word template.\nBut you are welcome to use the quarto template as always! 11.3-activity-questions-iii.qmd\n\nNOTE however that you will need to refer to the instructions for photos and some links!\nWe will be continuing to build upon your work in Activity 11 Part 2. You might want to refer to information there!"
+  },
+  {
+    "objectID": "3-activities/instructions/11.3-activity-questions-iii.html#peer-review",
+    "href": "3-activities/instructions/11.3-activity-questions-iii.html#peer-review",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Peer Review",
+    "text": "Peer Review\nOn Canvas, you have been assigned to another group (or individual’s) questionnaire to review. Follow the directions on Canvas to view their questionnaire.\n\nFirst, read through their full questionnaire and write 1-3 comments or suggestions related to the full question order (based on Chapter 7 guidelines).\nThen, provide detailed feedback on 4 of their questions. Use the direct editing / suggesting view in Canvas.\n\nYou don’t need to write anything here, just leave your feedback on Canvas."
+  },
+  {
+    "objectID": "3-activities/instructions/11.3-activity-questions-iii.html#make-your-survey-online",
+    "href": "3-activities/instructions/11.3-activity-questions-iii.html#make-your-survey-online",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Make Your Survey Online",
+    "text": "Make Your Survey Online\nQualtrics is a software platform that allows industry and researchers to create and administer surveys.\n\nCode Survey\nGive it a shot creating your survey!\n\nAll group members will use your normal Cal Poly login to log into the Cal Poly Qualtrics account.\nTake a second to explore!\nHave one of your group members select “Create a New Project” in the lower left corner of the home page.\nUnder “From scratch”, choose “Survey” as the type of project you want to create:  and click “Get Started”\nChoose a reasonable name for your survey.\nYou should see a page like the one in the in-class slides that has a default question block and question started for you.\nShare the survey project with all of your group members!\n\nNavigate to the Projects page \nSelect the three dots \\(\\cdots\\) to the far right of your survey and choose “Collaborate” \nAdd your group member’s @calpoly.edu email addresses as collaborators.\n\nGet building! Code up at least 6 (six) of the questions you wrote for your questionnaire, including…\n\nat least two different blocks (pages) of questions\nboth open and closed-ended question types\nyour intro page and “thank you” pages\n\nPreview your survey using the button at the top right corner of the project window. Make edits as needed.\nShare your survey with us! Paste the link to your preview in the “Submission” box below. Make sure you make the preview link “public” as shown in the images below.\n\n\n\n\n\n\n\n\n\n\n\nTipSubmission\n\n\n\nLink to survey preview:\n\n\n\n\nExplore Panel\nYou won’t be administering this survey, but I want you to see what the online panels look like.\n\nWithin your survey page, navigate to Distributions rather than Survey.\nOn the first page that you get to, note the options you have, but choose Online Panel \nClick Create panel\nNavigate the panel creation pages to answer the questions below:\n\n\n\n\n\n\n\nTipSubmission\n\n\n\n\nWhat are the five nations that Qualtrics provides pre-made representative panels on?\nHow much would it cost to administer a survey with a sample size of 200 responses that would be representative of U.S. full time employees, assuming that your survey is 8 minutes long and you expect 40% of respondents who start to actually finish your survey. (leave all unmentioned options with the default)\nWhat question does Qualtrics use to determine the age categories for the quotas?\nCould I administer a survey in Arabic in Egypt if that was my target population?"
+  },
+  {
+    "objectID": "3-activities/instructions/11.3-activity-questions-iii.html#compare-to-experts",
+    "href": "3-activities/instructions/11.3-activity-questions-iii.html#compare-to-experts",
+    "title": "Activity 11: Questionnaire Writing",
+    "section": "Compare to Experts",
+    "text": "Compare to Experts\nThe actual instrument that Dr. Rashida Crutchfield and Dr. Jen Maguire designed and implemented in the 2017 CSU Basic Needs study is published online.\nIt is on pp. 20-40 of this Instrument Report.\nReview the instrument they used and write a couple of sentences reflecting:\n\nWhat did they do in their instrument that you hadn’t thought of?\nWhat do you think are the strengths and weaknesses of this instrument based on what we have learned and from your perspective as part of their target population!\n\nNote: This instrument is almost 10 years old! These researchers note that understanding of how to measure housing and food insecurity has been further developed, so newer instruments would have some changes."
   }
 ]

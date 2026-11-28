@@ -1,0 +1,100 @@
+---
+title: "Activity 11: Questionnaire Writing"
+subtitle: "Cal Poly Basic Needs Report -- Part III"
+execute: 
+  error: true
+  message: false
+  warning: false
+
+echo: false
+format:  
+  html: default
+  docx: default
+---
+::: callout-warning
+- Submit via CANVAS.
+
+- Delete any extraneous instructions (**like this box**) before submission. *You will be deducted points from now on if you do not follow this instruction!*
+
+- You do not need to do any R coding for this activity, **I would recommend that you use the Word template.**
+
+- But you are welcome to use the quarto template as always!  [11.3-activity-questions-iii.qmd](../student/11.3-activity-questions-iii.qmd)
+  - NOTE however that you will need to refer to the instructions for photos and some links!
+  
+:::
+
+We will be continuing to build upon your work in [Activity 11 Part 2](../instructions/11.2-activity-questions-ii.qmd). You might want to refer to information there!
+
+## Peer Review
+
+On Canvas, you have been assigned to another group (or individual's) questionnaire to review. Follow the directions on Canvas to view their questionnaire.
+
+1. First, read through their full questionnaire and write 1-3 comments or suggestions related to the full question order (based on Chapter 7 guidelines).
+2. Then, provide detailed feedback on 4 of their questions. Use the direct editing / suggesting view in Canvas. 
+
+You don't need to write anything here, just leave your feedback on Canvas.
+
+## Make Your Survey Online
+
+Qualtrics is a software platform that allows industry and researchers to create and administer surveys. 
+
+### Code Survey
+
+Give it a shot creating your survey!
+
+1. All group members will use your normal Cal Poly login to log into the [Cal Poly Qualtrics account](https://calpolycafes.co1.qualtrics.com/).
+2. Take a second to explore!
+3. Have **one** of your group members select "Create a New Project" in the lower left corner of the home page.
+4. Under "From scratch", choose "Survey" as the type of project you want to create: ![](../_images/11.3-qualtrics1.png){width=30%} and click "Get Started"
+5. Choose a reasonable name for your survey.
+6. You should see a page like the one in the in-class slides that has a default question block and question started for you.
+7. Share the survey project with all of your group members!
+    - Navigate to the **Projects** page ![](../_images/11.3-qualtrics-projects.png){width=20%}
+    - Select the three dots $\cdots$ to the far right of your survey and choose "Collaborate" ![](../_images/11.3-qualtrics-collab.png){width=50%}
+    - Add your group member's @calpoly.edu email addresses as collaborators.
+8. **Get building!** Code up at least 6 (six) of the questions you wrote for your questionnaire, including...
+    - at least two different blocks (pages) of questions
+    - both open and closed-ended question types
+    - your intro page and "thank you" pages
+9. **Preview** your survey using the button at the top right corner of the project window. Make edits as needed.
+10. **Share** your survey with us! Paste the link to your preview in the "Submission" box below. Make sure you make the preview link "public" as shown in the images below.
+    - ![](../_images/11.3-qualtrics-share.png){width=50%}
+    - ![](../_images/11.3-qualtrics-preview.png){width=50%}
+
+:::callout-tip
+## Submission
+
+Link to survey preview: 
+:::
+
+### Explore Panel
+
+You won't be administering this survey, but I want you to see what the online panels look like.
+
+1. Within your survey page, navigate to **Distributions** rather than **Survey**.
+2. On the first page that you get to, note the options you have, but choose **Online Panel** ![](../_images/11.3-qualtrics-panel.png){width=50%}
+3. Click **Create panel**
+4. Navigate the panel creation pages to answer the questions below:
+
+:::callout-tip
+## Submission
+
+1. What are the five nations that Qualtrics provides pre-made representative panels on?
+2. How much would it cost to administer a survey with a sample size of 200 *responses* that would be representative of U.S. full time employees, assuming that your survey is 8 minutes long and you expect 40% of respondents who start to actually finish your survey. (leave all unmentioned options with the default)
+3. What question does Qualtrics use to determine the age categories for the quotas?
+4. Could I administer a survey in Arabic in Egypt if that was my target population?
+
+:::
+
+## Compare to Experts
+
+The actual instrument that Dr. Rashida Crutchfield and Dr. Jen Maguire designed and implemented in the 2017 CSU Basic Needs study is published online.
+
+It is on pp. 20-40 of this [Instrument Report](https://www.calstate.edu/impact-of-the-csu/student-success/basic-needs-initiative/Documents/FoodandHousingInsecurity_WhitePaper_2017_FINAL.pdf).
+
+Review the instrument they used and write a couple of sentences reflecting:
+
+- What did they do in their instrument that you hadn't thought of?
+- What do you think are the strengths and weaknesses of this instrument based on what we have learned and from your perspective as part of their target population!
+
+**Note:** This instrument is almost 10 years old! These researchers note that understanding of how to measure housing and food insecurity has been further developed, so newer instruments would have some changes.
