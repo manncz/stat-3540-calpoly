@@ -1,0 +1,24 @@
+---
+title: "Activity 12: Putting it All Together"
+subtitle: "Random Assignment vs. Random Sampling"
+execute: 
+  error: true
+  message: false
+  warning: false
+
+echo: false
+format:
+  docx: default
+  html: default
+---
+::: callout-warning
+- Submit via Gradescope, don't forget to assign pages to the questions in the outline!
+
+- Delete any extraneous instructions (**like this box**) before submission. *You will be deducted points from now on if you do not follow this instruction!*
+
+- You do not need to do any R coding for this activity, **I would recommend that you use the Word template.**
+
+- But you are welcome to use the quarto template as always!  [12-activity-together.qmd](../student/12-activity-together.qmd)
+  - NOTE however that you will need to refer to the instructions for photos and some links!
+  
+:::

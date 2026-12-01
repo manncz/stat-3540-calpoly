@@ -1,0 +1,38 @@
+---
+title: "12.1 Preparation: Extended Topics"
+number-sections: true
+number-depth: 2
+---
+
+```{r}
+#| include: false
+#| label: packages-setup
+
+library(tidyverse)
+```
+
+#### 📽 Watch Videos: 55 min
+
+------------------------------------------------------------------------
+
+::: callout
+## Learning Objectives
+- Compare and contrast survey sampling and experimental design
+- Consider covariate adjustment with randomized experiments versus observational studies
+- Consider multi-level experiments and sampling designs
+:::
+
+
+## Covariate Adjustment
+
+- 📽 Follow along with the [slides](../2-slides/12.1-exp-and-obs.qmd).
+
+video coming soon
+
+## Multi-level Designs
+
+- 📽 Follow along with the [slides](../2-slides/12.1-exp-and-obs.qmd#/multi-level-designs).
+
+video coming soon
+
+

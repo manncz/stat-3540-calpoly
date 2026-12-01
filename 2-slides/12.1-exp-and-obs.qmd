@@ -1,0 +1,507 @@
+---
+title: "Module 12: Putting it All Together"
+subtitle: "Covariate Adjustment with Experiments and Observational Studies & Multi-level Designs"
+format: 
+  revealjs:
+    # theme: simple # other modern-ish options: dark, simple, solarized
+    theme: simple
+    slide-number: c/t 
+    # chalkboard: true # lets you draw on top of slides (keyboard: c) or open a board (b)
+    width: 1200
+    height: 675
+    css: modern-slides.css
+    auto-stretch: false
+    html-math-method: mathjax
+    html-table-processing: none
+execute: 
+  warning: false
+  message: false
+  echo: true
+---
+
+```{r}
+#| echo: false
+
+library(tidyverse)
+library(gt)
+library(emmeans)
+library(moderndive)
+```
+
+# Covariate Adjustment
+
+## Controlling for Variation in Randomized Experiments
+
+- Inclusion criteria
+- Direct controls
+- Blocking
+ 
+
+## Limitations to blocking
+
+- Sometimes, difficult or impossible to create the blocks
+- Maybe there are way too many levels of the blocking variable 
+- Maybe there are way too many blocking variables 
+- Maybe the values of the nuisance variable of interest vary greatly between units, so you can't create blocks that have small within-block variability.  
+- And what about analyzing data from an observational study?? 
+
+## Covariate Adjustment (ANCOVA)
+
+- Assume you have a variable $x$, that you think would explain variability in $y$ 
+- As an alternative to blocking, you can **adjust** for this variable (covariate) at the **analysis** stage
+- ANOVA model with covariates added is called Analysis of Covariance (ANCOVA)  
+- ANCOVA (usually) assumes a linear relation between the response ($y$) and a covariate ($x$), and adjusts the comparison of the treatments means based on the values of the covariate.
+- When $x$ and $y$ are related, this reduces the experimental error and increases the power over an analysis that ignores the covariate.
+
+
+## Basic ANCOVA Model
+
+- Assume a single factor and CRD $$y_{ij} = \mu + \alpha_i + \beta x_{ij} + \epsilon_{ij}$$
+- $y_{ij}$ represents the $j^{th}$ response on the $i^{th}$ treatment
+- $\mu$ represents the overall mean response
+- $\alpha_{i}$ represents the (fixed) effect of the $i^{th}$ treatment on the response
+- $x_{ij}$ represents the value of the covariate for the $j^{th}$ experimental unit on the $i^{th}$ treatment
+- $\beta$ represents the slope coefficient, corresponding to the covariate $(x)$
+- $\epsilon_{ij}$ represents random error
+
+## Basic ANCOVA Model
+
+			
+$$y_{ij} = \mu + \alpha_i + \beta x_{ij} + \epsilon_{ij}$$
+
+:::columns
+:::column
+
+**Notes:**
+
+- For the $i^{th}$ treatment, the covariate model implies a linear regression with slope $\beta$ and intercept $\mu+\alpha_i$
+- The $\alpha_i$ 's can all be different
+- Thus, this simple covariate model is called a *parallel lines* or *separate-intercepts* model.
+
+:::
+:::column
+
+**Assumptions**
+
+-  $\sum \alpha_i = 0$; 
+-  $x$ and $y$ are linearly related
+- $\epsilon_{ij} \overset{iid}{\sim} N(0, \sigma^2_\epsilon)$
+- **The treatments do not affect the covariates**.
+
+:::
+:::
+
+## Example: Filament Strength {.smaller}
+
+Three different machines produce a monofilament fiber for a textile company. The process engineer is interested in determining if there is a difference in the breaking strength of the fiber produced by the three machines. However, the strength of a fiber is related to its diameter, with thicker fibers being
+generally stronger than thinner ones. A random sample of five fiber specimens is selected from each machine. The fiber strength (strength in pounds) and the corresponding diameter (diameter in 10$^{-3}$ inches) for each specimen is recorded.
+
+:::columns
+:::column
+- Response variable:
+- Treatment structure:
+  - Name:
+  - Factors:
+  - $t =$ 
+  
+:::
+:::column
+
+- Design structure:
+  - Name:
+  - e.u./m.u.:
+  - $N = n =$
+- Any covariate(s)?
+
+:::
+:::
+
+## ANCOVA Model: Filament Strength
+
+	
+$$y_{ij} = \mu + \alpha_i + \beta x_{ij} + \epsilon_{ij}$$
+$i = \qquad \qquad \qquad j =$
+	
+- $y_{ij}$: 
+- $\mu$: 
+- $\alpha_{i}$: 
+- $x_{ij}$:
+- $\beta$: 
+- $\epsilon_{ij}$:
+
+
+
+
+##  Testing hypothesis about the Treatments
+
+
+Hypotheses for testing machine effect:
+				
+$$H_0: \alpha_1 = \alpha_2 = \alpha_3 = 0 \text{ vs. } H_A: \text{At least one of the } \alpha_i \ne 0$$
+
+- If $H_0$ is true, this simple covariate model becomes: $$y_{ij} = \mu + \beta x_{ij} + \epsilon_{ij}$$ 
+- Thus, what we do is an $F$-ratio test, comparing the separate lines model and simple covariate model.
+- Tests for differences between the *adjusted* mean strengths of filaments from machines rather than the unadjusted mean strengths.
+
+
+## Example Filament strength (contd.)
+
+
+```{r}
+fiber_dat <- readxl::read_xlsx("_data/12-FilamentStrength.xlsx")
+```
+
+```{r}
+#| echo: false
+
+fiber_dat |> 
+  slice_head(n = 5) |> 
+  knitr::kable()
+```
+
+```{r}
+options(contrasts = c("contr.sum", "contr.poly"))
+```
+
+## Filament Strength: ANOVA Model
+**One-Way ANOVA**: **not** adjusting for filament diameter
+
+:::columns
+:::column
+
+```{r}
+anova.mod <- lm(Strength ~ Machine, data = fiber_dat)
+
+anova(anova.mod)
+
+```
+
+:::
+:::column
+
+
+```{r}
+summary(anova.mod)
+```
+
+
+:::
+:::
+
+## Filament Strength: ANCOVA Model
+**Simple One-Way ANCOVA**: **adjusting** for filament diameter
+
+:::columns
+:::column
+
+```{r}
+adj.mod <- lm(Strength ~ Machine + Diameter, data = fiber_dat)
+
+
+anova(adj.mod)
+```
+
+:::
+:::column
+
+
+
+```{r}
+summary(adj.mod)
+```
+
+:::
+:::
+
+## Hypothesis Testing for ANCOVA in R
+
+$F$-ratio test:
+
+```{r}
+notreat.mod <- lm(Strength ~ Diameter, data = fiber_dat)
+
+
+anova(notreat.mod, adj.mod)
+```
+
+
+## Least Square Means
+
+
+
+:::columns
+:::column
+
+**Non-adjusted Treatment Means**
+
+```{r}
+emmeans(anova.mod, ~ Machine)
+```
+
+:::
+:::column
+
+**Covariate-adjusted Treatment Means**
+
+```{r}
+emmeans(adj.mod, ~ Machine)
+```
+
+:::
+:::
+
+
+## Filament Strength: ANCOVA Model
+
+:::columns
+:::{.column width=45%}
+```{r}
+#| code-fold: true
+
+fiber_dat |> 
+  ggplot(aes(x = Machine, y = Strength, color = Machine)) +
+  geom_point(size = 4)
+```
+:::
+:::{.column width=55%}
+
+```{r}
+#| code-fold: true
+
+fiber_dat |> 
+  ggplot(aes(x = Diameter, y = Strength, color = Machine)) +
+  geom_point(size = 4) +
+  geom_parallel_slopes(se = F)
+```
+
+:::
+:::
+
+## Covariate Adjustment -- Experiments vs. Observational Studies
+
+- Randomized experiments: purpose is to **increase precision**
+  - design means *on average* (in the long run), covariates are balanced between treatment groups
+  - decreases within treatment group variation in analysis
+- Observational studies: purpose is to **decrease bias**
+  - adjust for **confounding** variables
+  - analysis accounts for imbalanced covariates between treatment groups
+
+## Covariate Adjustment with Observational Studies
+
+- Zhao, Vodicka, Sram and Hemminki (2000) investigated impact of 1,3-butadiene exposure on DNA in 26 men working at a chemical plant in the Czech Republic.  
+- Reponse: DNA adduct N-1-THB-Ade (adducts per $10^9$ nucleotides)
+- Covariages: Age, smoker, and cigarettes per day
+
+
+```{r}
+#| echo: false
+
+dna_dat <- readxl::read_xlsx("_data/dna_data.xlsx") |> 
+  janitor::clean_names()
+
+dna_dat |> 
+  slice_head(n = 3) |> 
+  knitr::kable() 
+```
+
+
+## Example: Chemical Exposure {.smaller}
+
+:::columns
+:::column
+
+
+- 15 exposed men + 11 men who worked at the same company, in a different unit (control)
+- The N-1-THB-Ade levels were very right skewed, so use the natural log as the outcome
+
+
+```{r}
+#| echo: false
+
+dna_dat |> 
+  ggplot(aes(x = group, y = log(n_1_thb_ade))) +
+  geom_boxplot(alpha = .7) +
+  geom_jitter(height = 0, width = .1,
+              size = 3, color = "blue") +
+  labs(x = "Chemical Exposure Group",
+       y = "Log N-1-THB-Ade")
+```
+:::
+:::column
+
+```{r}
+simple_mod <- lm(log(n_1_thb_ade) ~ group, data = dna_dat)
+summary(simple_mod)
+```
+
+:::
+:::
+
+## Example: Chemical Exposure - Confounders
+
+
+```{r}
+#| echo: false
+
+dna_dat |> 
+  group_by(group) |> 
+  summarize(mean_log_n1 = mean(log(n_1_thb_ade)),
+            mean_cigs = mean(cigarettes_day),
+            prop_smoke = mean(smoking == "smoker"),
+            mean_age = mean(age)) |> 
+  knitr::kable(digits = 2,
+               col.names = c("Group","Mean Log Resp.", "Mean Cig.", "% Smoke", "Mean Age"))
+
+```
+
+- Key information: 1,3-butadiene is contained in cigarette smoke
+- Do we trust the results that the chemical exposure **led** to  increased N -1-THB-Ade yet?
+
+## Example: Chemical Exposure - Adjusted Analysis
+
+```{r}
+adj_mod <- lm(log(n_1_thb_ade) ~ group + cigarettes_day, data = dna_dat)
+
+summary(adj_mod)
+```
+
+
+## Covariate Adjustment -- Just the Beginning
+
+- We have only covered the most basic covariate adjustment method & model
+- For more complicated cases, read more!
+
+# Multi-level Designs
+
+## Parallels between Experimental and Survey Designs
+
+:::columns
+:::column
+**Experimental Design**
+
+- CRD
+- Blocked
+  - RCBD
+  - Generalized Blocked
+  - Latin-squares
+  
+:::
+:::column
+**Sampling Design**
+
+- SRS
+- Stratified Random Sampling
+:::
+:::
+
+:::callout-tip
+# ONE experimental or sampling unit
+
+For these designs, there is a single experimental or sampling unit and one round of randomization or sampling
+:::
+
+## Split-Plot Experimental Design
+
+:::columns
+:::{.column width=60%}
+
+- Two factors
+- For whatever reason, it is expensive or difficult to apply all treatment combinations of the two factors to one unit
+- Solution: **Split-plot** design: Two sizes/sets of units and two randomizations
+  1. *whole-plot* unit, factor, and randomization
+  2. *split-plot* unit, factor, and randomization
+
+:::
+:::{.column width=40%}
+
+![](_images/12-split-plot-blank.png)
+:::
+:::
+
+## Split-Plot Experiment -- Ag. Example
+
+:::columns
+:::{.column width=60%}
+- Design comes from agriculture -- literally plots!
+- *whole-plot* 
+  - e.u.: full plot 
+  - factor: irrigation ($a = 3$ levels) 
+  - randomization: CRD ($r = 2$)
+- *split-plot* 
+  - e.u.: plot section
+  - factor: corn variety ($b = 4$ levels)
+  - randomization: CRBD 
+  
+:::
+:::{.column width=40%}
+![](_images/12-split-plot-filled.png)
+:::
+:::
+
+## Split-Plot Experiment -- Weird Blocking?
+
+:::columns
+:::{.column width=60%}
+- This looks sort of like a blocked experiment, where the whole-plot units are the blocks... 
+  - But I thought we couldn't have a factor confounded with blocks??
+- We can **estimate a main effect** of the whole-plot factor and interaction **because there is replication** of the whole-plot units
+- The effect is **causal**  because the factor was **randomly assigned** to the whole-plot units
+
+:::
+:::{.column width=40%}
+![](_images/12-split-plot-filled.png)
+:::
+:::
+## Split-Plot Experiment -- Model to Match Randomization
+
+$$\begin{align}
+y_{ijk} = \mu + \alpha_i &+ \eta_{k(i)} \\
+&+ \beta_j + \alpha\beta_{ij} + \epsilon_{k(ij)}
+\end{align}$$
+
+</br>
+
+- whole-plot error: $\eta_{k(i)} \overset{iid}{\sim} N(0, \sigma^2_{w})$
+- split-plot error: $\epsilon_{k(ij)} \overset{iid}{\sim} N(0, \sigma^2_{s})$
+
+## Split-Plot Experiment -- Skeleton ANOVA
+
+| Source of Variation | DF  |
+|---------------------|-----|
+|                     |     |
+
+
+## Two-Stage Cluster Random Sample
+
+- Similar idea in sampling... 2 stages of sampling
+- May be difficult to get a sampling frame at the level of your desired elements (i.e. observational units)
+  - You faced this in the islands!
+- **Solution**
+  1. Take a random sample of primary sampling units (psus) **clusters** that are easier to get a frame for (e.g. towns)
+  2. Take a random sample of desired elements within the clusters/psus -- secondary sampling units (ssus) (e.g. households)
+  
+
+## Two-Stage Cluster Random Sample
+
+![](_images/12-two-stage-sampling.png){width=80%}
+
+## Analysis to Match Sampling
+
+- Just need to figure out appropriate weights! $\hat{\mu}_w = \frac{\sum w_{ij}y_{ij}}{\sum w_{ij}}$
+- take a sample of size $n$ from $N$ clusters (psus): $i = 1, ..., n$
+- take a sample of size $m_i$ from $M_i$ ssus in cluster $i$: $j = 1, ..., m_i$
+- The the weight for ssu $j$ from cluster/psu $i$ is the **inverse of the probability of sampling**
+
+$$\pi_{ij} = P(\text{ psu }i \text{ sampled})\times P(j^{th} \text{ ssu in psu } i \text{ sampled}| \text{ psu }i \text{ sampled})$$
+$$w_{ij} = \frac{1}{\pi_{ij}} = \frac{N}{n}\frac{M_i}{m_i}$$
+
+
+## Key Takeaways
+
+- We have learned the building blocks for experimental design and survey design
+- Real applications may require more complicated designs
+  - Put building blocks together to create or understand more complicated designs
+- Design to minimize bias and variance
+  - not all *error* is bias -- just variance
+- Analysis needs to match design!
+

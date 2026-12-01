@@ -1,0 +1,13 @@
+---
+title: "Activity 12: Putting it All Together"
+subtitle: "Random Assignment vs. Random Sampling"
+execute: 
+  error: true
+  message: false
+  warning: false
+
+author: Your Name(s)
+echo: true
+embed-resources: true
+format: typst
+---
