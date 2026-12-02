@@ -1,6 +1,6 @@
 ---
 title: "Activity 12: Putting it All Together"
-subtitle: "Random Assignment vs. Random Sampling"
+subtitle: "Random Assignment and Random Sampling"
 execute: 
   error: true
   message: false
@@ -21,4 +21,247 @@ format:
 - But you are welcome to use the quarto template as always!  [12-activity-together.qmd](../student/12-activity-together.qmd)
   - NOTE however that you will need to refer to the instructions for photos and some links!
   
+:::
+
+## Do Words Effect Matter?
+
+Natasha Ivkovic (an Australian influencer) ran an experiment in 2018, to try to show that words don't just effect human emotions, but matter itself!
+
+📽️ Watch the first 20 seconds of her [video on Instagram](https://www.instagram.com/reel/DedYF3fJ9sQ/?fqnt=MXBiNnlrM2l5dWlpYg==) to see her explanation of the experiment in 2018.
+
+If you can't access the video here is the recap:
+
+- She had two jars of rice, one labeled "Love" and one labeled "hate"
+- Every day for 180 days she said "I love you" to the love jar and "I hate you" to the hate jar.
+- At the end of the 180 days, the rice in the hate jar was black and completely moldy while the rice in the love jar looked unchanged.
+
+::: {layout-ncol=2}
+![Rice at beginning 2018 of experiment](../_images/12-exp.png)
+
+![Rice at end of 2018 experiment](../_images/12-exp-end.png)
+:::
+
+### 1. Describe the experiment
+
+Define the treatment and experimental design she used in 2018
+
+**Treatment structure**
+
+  + Name of the treatment structure: ________________________
+  + Factor(s) + Levels: ________________________
+  + t = ______
+  
+**Design structure**
+
+  - Randomization name: __________________
+  - e.u.: _________________
+  - r = ________
+  - m.u.= ____________
+  - N = n = ______
+  
+### 2. What would you improve?
+
+a. What is a major issue with this experiment?
+b. What questions do you have for her related to inclusion criteria and direct controls?
+c. Design an improved experiment, including a blueprint below for your improved experiment as well as a description of what you would do. 
+
+### 3. Take 2 Design
+
+📽️ Watch the rest of the [Instagram reel](https://www.instagram.com/reel/DedYF3fJ9sQ/?fqnt=MXBiNnlrM2l5dWlpYg==) to see how she updated her experiment this year.
+
+Define the treatment and experimental design she is currently using
+
+**Treatment structure**
+
+  + Name of the treatment structure: ________________________
+  + Factor(s) + Levels: ________________________
+  + t = ______
+  
+**Design structure**
+
+  - Randomization name: __________________
+  - e.u.: _________________
+  - r = ________
+  - m.u.= ____________
+  - N = n = ______
+  
+### 4. Take 2 Critique
+
+a. Would you trust results from her new experiment? Why or why not?
+b. It looks like she stores the jars all together on a tray (unclear). Do you think there are any issues with this? How would you store the jars each day?
+c. How can she generalize her results from this experiment?
+d. What would you suggest to allow for broader generalization?
+
+## Born in Brazil
+
+In April 2016, a class-action lawsuit was filed against All Market Inc., the parent company of Vita Coco coconut water. The plaintiffs claimed that the catch-phrase “Born in Brazil” (which was on the side of the bottle) was misleading to consumers becuase the actual coconuts used to make the coconut water primarily come from Thailand and the Philippines and other countries in Southeast Asia.
+
+My team at [Analysis Group, Inc.](https://www.analysisgroup.com/Insights/cases/joshua-wasser-et-al.-v.-all-market-inc) supported Dr. Joel H. Steckel to design and analyze a survey investigating whether consumers would, in fact, be deceived by the slogan. The plaintiff's side needed to show that a “reasonable” consumer would **both** 
+
+  1. be mislead by this phrase on the package to think that the coconut water came exclusively from Brazilian coconuts
+  2. AND would be willing to pay more for a coconut water that came from Brazilian coconuts than other coconuts. (so there were actual *damages* in terms of money)
+  
+### 5. Sampling the Population 
+  
+**Our population of interest was adult consumers in the US who purchase coconut water (of any brand).**
+
+I hope you agree that it is not feasible to get a full sampling frame of these consumers (through ethical means... maybe Amazon/Target could get us one?). Let's think through other options.
+
+a. Design a multi-stage cluster sample that could feasibly get a representative, probability sample of this population. (It is okay if it would be very expensive, but keep it ethical)
+
+We weren't able to do a probability sample unfortunately, but instead used a panel service and quota sampling. We set quotas to the general US population and had screening questions asking what among 12 grocery products they had purchased in the previous two weeks, which included coconut water. They were eligible to take the survey if they reported purchasing coconut water.
+
+b. Do you think coverage error is likely given this method? Do you expect that error to result in bias?
+
+c. What is the limitation of doing quota sampling for inference? (hint: think about whether this is a probability sample or non-probability sample and the implications of this)
+
+### 6. Designing an Online Survey Experiment
+
+As a reminder, our aims here are to determine whether there is evidence that coconut water consumers would:
+
+  1. be mislead by this phrase on the package to think that the coconut water came exclusively from Brazilian coconuts
+  2. AND would be willing to pay more for a coconut water that came from Brazilian coconuts than other coconuts. (so there were actual *damages* in terms of money)
+  
+We designed a survey with an embedded experiment aimed to answer these questions.
+  
+In 2018, (when we did this study), there were two other major coconut water brands in the store: Zico and O.N.E.. 
+
+a. We enlisted a graphic designer to create 3-D and turnable images of a 34oz bottle of coconut water from each of these brands. Why did we do this rather than just include plain images?
+
+When they started the survey, participants were randomly assigned to see the Vita Coco bottle with the "Born in Brazil" phrase on the side of the bottle as usual or to see the bottle with the phrase removed, but all else the same. 
+
+b. This is what is called a Bernoilli randomized experiment (we talked very briefly about this at the beginning of the semester). Why couldn't we implement a CRD in this case?
+
+All participants saw (and could interact i.e. turn around) all three brands of bottles. After seeing the bottle, they were asked if they would buy that coconut water and  how much they would pay for it. They were also asked where they thought the coconut water came from.
+
+c. We randomized the order that each respondent saw the three brands. Why was it important to do that?
+
+d. Do you have any other concerns about bias in terms of how the survey or experiment was designed?
+
+e. What are direct controls you would make sure to implement in the study to reduce experimental error.
+
+g. What are some covariates you might like to gather for the analysis to increase precision.
+
+### 7. Error (Variability) vs. Bias
+
+The primary analysis we did were testing:
+
+1. Whether there was a difference in the proportion of respondents who said they would purchase Vita Coco between the group who saw the "Born in Brazil" versus control bottles.
+2. Whether there was a difference in the mean price willing to pay for the bottle between the two treatment groups.
+
+For each of the following design and analysis decisions in this study, would they impact sampling/experimental **error** (i.e. variability) or **bias** of estimates?
+
+| Decision | error/variance | bias       |
+|--------------|:--:|:--:|
+|  randomly assign "Born in Brazil"        | $\bigcirc$     | $\bigcirc$ |
+|  randomize the order you saw the three brands         | $\bigcirc$     | $\bigcirc$ |
+|  exclude participants who hadn't bought coconut water in the past 2 weeks         | $\bigcirc$     | $\bigcirc$ |
+| make sure everything about the bottles for the two treatments was visually the same other than "Born in Brazil"   | $\bigcirc$     | $\bigcirc$ |
+| include the amount they said they would pay for the Zico water as a covariate in our analysis  | $\bigcirc$     | $\bigcirc$ |
+
+## Algebra Curriculum
+
+Let's revisit our educational experiment for algebra curricula. We are going to think about how the same question could be answered through an experiment versus an observational study. Note that these are made up by Dr. C.
+
+**Research question:** Does a novel algebra curriculum improve teacher's self-efficacy and perceived learning of students?
+
+**Experiment:**
+ 
+  - 20 school districts in Central Iowa (Ames, Des Moines, Ankeny, Boone, Johnson, etc.) agree to be part of our study. 
+  - There can be multiple HS alegbra teachers in each district, which vary by district.
+  - We create 5 blocks based on rurality, size, and funding for the school districts. Within each block, we randomly assign 2 districts to the novel curriculum and 2 to continue business as usual.
+  - We train high school Algebra instructors from the 10 randomly assigned districts in the novel curriculum. Before the training started, we gave the teachers a questionnaire regarding their self-efficacy and enjoyment with teaching algebra and what they perceive to be major conceptual challenges for students. 
+  - The teachers teach their assigned curriculum for a year. We re-administer the questionnaire at the end of each term.
+  
+**Observational Study:**
+
+  - The Iowa legislature got a grant to train high school Algebra instructors from 50 school districts in a novel algebra curriculum in 2024. There are 327 school districts total.
+  - The instructors who were trained implemented the new curriculum in their classes in 2025. 
+  - We define 5 strata based on rurality, size, and funding for the school districts. We randomly sample (SRS) 4 districts from each from each strata, from both the population of 50 trained districts and 357 untrained districts, resulting in a sample of 20 districts from each group. 
+  - We work with the 40 sampled school districts to administer a questionnaire regarding the teacher's self-efficacy and enjoyment with teaching algebra and what they perceive to be major conceptual challenges for students. 
+
+### 8. Defining the Designs
+
+Fill in the important elements of the two study designs below:
+
+:::columns
+:::column
+**Experiment**
+
+- Generalizing population: 
+
+*Treatment structure*
+
+  + Name of the treatment structure: 
+  + Factor(s) + Levels:
+  + t = 
+  
+*Design structure*
+
+  - Randomization name: _
+  - blocks:  , m = 
+  - e.u.: 
+  - $r_m$ (replicates per block) = 
+  - m.u.= 
+  - n = 
+
+:::
+:::column
+**Obs. Study**
+
+- Generalizing population: 
+
+*Treatment structure*
+
+- Type of obs. study ([hint](https://manncz.github.io/stat-3540-calpoly/2-slides/09.2-obs-studies.html#/types-observational-studies)): 
+- Factor(s) + Levels:
+- t = 
+
+*Sampling structure* -- per **group** ([notation](https://manncz.github.io/stat-3540-calpoly/2-slides/10.3-stratified-est-size.html#/notation-for-stratified-random-sampling))
+
+- Sampling name: 
+- strata: , $L=$
+- sampling unit:
+- $n_g$ =  
+- element (obs. unit):
+- n = 
+
+:::
+
+### 9. Drawing the Designs
+
+Create two study blueprints -- one for the experimental study and one for the observational study, and include them here in your submission. I recommend using Excalidraw as always!
+
+### 9. Analysis
+
+a. Write the statistical model that you would use to analyze the data from the **randomized experiment**. Assume we have a numeric measure of efficacy as our response based on the questionnaire. 
+  
+  - Make sure it is very clear what your unit of observation is in the model! There are two main ways you could go about this.
+  - As always, make sure you include the model assumptions, identify the values of indices, and define each component of the model.
+  
+b. For the observational study, we decide to use the average efficacy value for each district if there are multiple algebra teachers in the same district. What are the **weights** ($w_{ij}$) we should use to estimate the average efficacy for the treatment and control districts.
+
+:::callout-tip
+## Hint
+
+We don't have all of the information we need to fully calculate the weights -- note what additional information you would want and leave those values as notation.
+
+e.g. $w_{ij} = \frac{1}{2}\frac{1}{r_{ij}}$, where $r_{ij}$ is the response rate
+
+:::
+
+We aren't going to get into the specifics, but we can use weighted regression with adjusted for covariates to estimate the difference in efficacy between the treatment and control districts in the observational study.
+
+c. What covariates would you want to adjust for in the observational study and why? 
+
+d. Are there any covariates you would adjust for in the experimental study and why?
+
+### 10. Conclusions
+
+What kind of conclusions would you be comfortable making from the experimental study and the observational study as described here?
+
+:::callout-note
+
+I hope this is helping you see a bit more how random assignment and random sampling design considerations are related and how they differ! 
+
 :::
