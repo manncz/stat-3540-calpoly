@@ -137,9 +137,9 @@ The primary analysis we did were testing:
 1. Whether there was a difference in the proportion of respondents who said they would purchase Vita Coco between the group who saw the "Born in Brazil" versus control bottles.
 2. Whether there was a difference in the mean price willing to pay for the bottle between the two treatment groups.
 
-For each of the following design and analysis decisions in this study, would they impact sampling/experimental **error** (i.e. variability) or **bias** of estimates?
+For each of the following design and analysis decisions in this study, would they impact sampling/experimental **error** (i.e. variability) or **bias** of estimates? You could argue for both for two of the following decisions, but think about which one is the bigger reason.
 
-| Decision | error/variance | bias       |
+| Decision |variance | bias       |
 |--------------|:--:|:--:|
 |  randomly assign "Born in Brazil"        | $\bigcirc$     | $\bigcirc$ |
 |  randomize the order you saw the three brands         | $\bigcirc$     | $\bigcirc$ |
