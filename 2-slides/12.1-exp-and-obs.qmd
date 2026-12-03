@@ -160,6 +160,13 @@ fiber_dat |>
 ```
 
 ```{r}
+#| include: false
+
+fiber_dat |> 
+  summarize(mean_diam = mean(Diameter), .by = Machine)
+```
+
+```{r}
 options(contrasts = c("contr.sum", "contr.poly"))
 ```
 
