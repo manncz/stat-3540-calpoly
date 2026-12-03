@@ -9020,127 +9020,127 @@
     "objectID": "2-slides/12.1-exp-and-obs.html#controlling-for-variation-in-randomized-experiments",
     "href": "2-slides/12.1-exp-and-obs.html#controlling-for-variation-in-randomized-experiments",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Inclusion criteria\nDirect controls\nBlocking"
+    "section": "Controlling for Variation in Randomized Experiments",
+    "text": "Controlling for Variation in Randomized Experiments\n\nInclusion criteria\nDirect controls\nBlocking"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#limitations-to-blocking",
     "href": "2-slides/12.1-exp-and-obs.html#limitations-to-blocking",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Sometimes, difficult or impossible to create the blocks\nMaybe there are way too many levels of the blocking variable\nMaybe there are way too many blocking variables\nMaybe the values of the nuisance variable of interest vary greatly between units, so you can’t create blocks that have small within-block variability.\n\nAnd what about analyzing data from an observational study??"
+    "section": "Limitations to blocking",
+    "text": "Limitations to blocking\n\nSometimes, difficult or impossible to create the blocks\nMaybe there are way too many levels of the blocking variable\nMaybe there are way too many blocking variables\nMaybe the values of the nuisance variable of interest vary greatly between units, so you can’t create blocks that have small within-block variability.\n\nAnd what about analyzing data from an observational study??"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-ancova",
     "href": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-ancova",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Assume you have a variable \\(x\\), that you think would explain variability in \\(y\\)\nAs an alternative to blocking, you can adjust for this variable (covariate) at the analysis stage\nANOVA model with covariates added is called Analysis of Covariance (ANCOVA)\n\nANCOVA (usually) assumes a linear relation between the response (\\(y\\)) and a covariate (\\(x\\)), and adjusts the comparison of the treatments means based on the values of the covariate.\nWhen \\(x\\) and \\(y\\) are related, this reduces the experimental error and increases the power over an analysis that ignores the covariate."
+    "section": "Covariate Adjustment (ANCOVA)",
+    "text": "Covariate Adjustment (ANCOVA)\n\nAssume you have a variable \\(x\\), that you think would explain variability in \\(y\\)\nAs an alternative to blocking, you can adjust for this variable (covariate) at the analysis stage\nANOVA model with covariates added is called Analysis of Covariance (ANCOVA)\n\nANCOVA (usually) assumes a linear relation between the response (\\(y\\)) and a covariate (\\(x\\)), and adjusts the comparison of the treatments means based on the values of the covariate.\nWhen \\(x\\) and \\(y\\) are related, this reduces the experimental error and increases the power over an analysis that ignores the covariate."
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#basic-ancova-model",
     "href": "2-slides/12.1-exp-and-obs.html#basic-ancova-model",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Assume a single factor and CRD \\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\]\n\\(y_{ij}\\) represents the \\(j^{th}\\) response on the \\(i^{th}\\) treatment\n\\(\\mu\\) represents the overall mean response\n\\(\\alpha_{i}\\) represents the (fixed) effect of the \\(i^{th}\\) treatment on the response\n\\(x_{ij}\\) represents the value of the covariate for the \\(j^{th}\\) experimental unit on the \\(i^{th}\\) treatment\n\\(\\beta\\) represents the slope coefficient, corresponding to the covariate \\((x)\\)\n\\(\\epsilon_{ij}\\) represents random error"
+    "section": "Basic ANCOVA Model",
+    "text": "Basic ANCOVA Model\n\nAssume a single factor and CRD \\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\]\n\\(y_{ij}\\) represents the \\(j^{th}\\) response on the \\(i^{th}\\) treatment\n\\(\\mu\\) represents the overall mean response\n\\(\\alpha_{i}\\) represents the (fixed) effect of the \\(i^{th}\\) treatment on the response\n\\(x_{ij}\\) represents the value of the covariate for the \\(j^{th}\\) experimental unit on the \\(i^{th}\\) treatment\n\\(\\beta\\) represents the slope coefficient, corresponding to the covariate \\((x)\\)\n\\(\\epsilon_{ij}\\) represents random error"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#basic-ancova-model-1",
     "href": "2-slides/12.1-exp-and-obs.html#basic-ancova-model-1",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "\\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\]\n\n\nNotes:\n\nFor the \\(i^{th}\\) treatment, the covariate model implies a linear regression with slope \\(\\beta\\) and intercept \\(\\mu+\\alpha_i\\)\nThe \\(\\alpha_i\\) ’s can all be different\nThus, this simple covariate model is called a parallel lines or separate-intercepts model.\n\n\nAssumptions\n\n\\(\\sum \\alpha_i = 0\\);\n\\(x\\) and \\(y\\) are linearly related\n\\(\\epsilon_{ij} \\overset{iid}{\\sim} N(0, \\sigma^2_\\epsilon)\\)\nThe treatments do not affect the covariates."
+    "section": "Basic ANCOVA Model",
+    "text": "Basic ANCOVA Model\n\\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\]\n\n\nNotes:\n\nFor the \\(i^{th}\\) treatment, the covariate model implies a linear regression with slope \\(\\beta\\) and intercept \\(\\mu+\\alpha_i\\)\nThe \\(\\alpha_i\\) ’s can all be different\nThus, this simple covariate model is called a parallel lines or separate-intercepts model.\n\n\nAssumptions\n\n\\(\\sum \\alpha_i = 0\\);\n\\(x\\) and \\(y\\) are linearly related\n\\(\\epsilon_{ij} \\overset{iid}{\\sim} N(0, \\sigma^2_\\epsilon)\\)\nThe treatments do not affect the covariates."
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#example-filament-strength",
     "href": "2-slides/12.1-exp-and-obs.html#example-filament-strength",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Three different machines produce a monofilament fiber for a textile company. The process engineer is interested in determining if there is a difference in the breaking strength of the fiber produced by the three machines. However, the strength of a fiber is related to its diameter, with thicker fibers being generally stronger than thinner ones. A random sample of five fiber specimens is selected from each machine. The fiber strength (strength in pounds) and the corresponding diameter (diameter in 10\\(^{-3}\\) inches) for each specimen is recorded.\n\n\n\nResponse variable:\nTreatment structure:\n\nName:\nFactors:\n\\(t =\\)\n\n\n\n\nDesign structure:\n\nName:\ne.u./m.u.:\n\\(N = n =\\)\n\nAny covariate(s)?"
+    "section": "Example: Filament Strength",
+    "text": "Example: Filament Strength\nThree different machines produce a monofilament fiber for a textile company. The process engineer is interested in determining if there is a difference in the breaking strength of the fiber produced by the three machines. However, the strength of a fiber is related to its diameter, with thicker fibers being generally stronger than thinner ones. A random sample of five fiber specimens is selected from each machine. The fiber strength (strength in pounds) and the corresponding diameter (diameter in 10\\(^{-3}\\) inches) for each specimen is recorded.\n\n\n\nResponse variable:\nTreatment structure:\n\nName:\nFactors:\n\\(t =\\)\n\n\n\n\nDesign structure:\n\nName:\ne.u./m.u.:\n\\(N = n =\\)\n\nAny covariate(s)?"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#ancova-model-filament-strength",
     "href": "2-slides/12.1-exp-and-obs.html#ancova-model-filament-strength",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "\\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\] \\(i = \\qquad \\qquad \\qquad j =\\)\n\n\\(y_{ij}\\):\n\\(\\mu\\):\n\\(\\alpha_{i}\\):\n\\(x_{ij}\\):\n\\(\\beta\\):\n\\(\\epsilon_{ij}\\):"
+    "section": "ANCOVA Model: Filament Strength",
+    "text": "ANCOVA Model: Filament Strength\n\\[y_{ij} = \\mu + \\alpha_i + \\beta x_{ij} + \\epsilon_{ij}\\] \\(i = \\qquad \\qquad \\qquad j =\\)\n\n\\(y_{ij}\\):\n\\(\\mu\\):\n\\(\\alpha_{i}\\):\n\\(x_{ij}\\):\n\\(\\beta\\):\n\\(\\epsilon_{ij}\\):"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#testing-hypothesis-about-the-treatments",
     "href": "2-slides/12.1-exp-and-obs.html#testing-hypothesis-about-the-treatments",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Hypotheses for testing machine effect:\n\\[H_0: \\alpha_1 = \\alpha_2 = \\alpha_3 = 0 \\text{ vs. } H_A: \\text{At least one of the } \\alpha_i \\ne 0\\]\n\nIf \\(H_0\\) is true, this simple covariate model becomes: \\[y_{ij} = \\mu + \\beta x_{ij} + \\epsilon_{ij}\\]\nThus, what we do is an \\(F\\)-ratio test, comparing the separate lines model and simple covariate model.\nTests for differences between the adjusted mean strengths of filaments from machines rather than the unadjusted mean strengths."
+    "section": "Testing hypothesis about the Treatments",
+    "text": "Testing hypothesis about the Treatments\nHypotheses for testing machine effect:\n\\[H_0: \\alpha_1 = \\alpha_2 = \\alpha_3 = 0 \\text{ vs. } H_A: \\text{At least one of the } \\alpha_i \\ne 0\\]\n\nIf \\(H_0\\) is true, this simple covariate model becomes: \\[y_{ij} = \\mu + \\beta x_{ij} + \\epsilon_{ij}\\]\nThus, what we do is an \\(F\\)-ratio test, comparing the separate lines model and simple covariate model.\nTests for differences between the adjusted mean strengths of filaments from machines rather than the unadjusted mean strengths."
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#example-filament-strength-contd.",
     "href": "2-slides/12.1-exp-and-obs.html#example-filament-strength-contd.",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "fiber_dat &lt;- readxl::read_xlsx(\"_data/12-FilamentStrength.xlsx\")\n\n\n\n\n\n\nMachine\nStrength\nDiameter\n\n\n\n\nA\n36\n20\n\n\nA\n41\n25\n\n\nA\n39\n24\n\n\nA\n42\n25\n\n\nA\n49\n32\n\n\n\n\n\n\noptions(contrasts = c(\"contr.sum\", \"contr.poly\"))"
+    "section": "Example Filament strength (contd.)",
+    "text": "Example Filament strength (contd.)\n\nfiber_dat &lt;- readxl::read_xlsx(\"_data/12-FilamentStrength.xlsx\")\n\n\n\n\n\n\nMachine\nStrength\nDiameter\n\n\n\n\nA\n36\n20\n\n\nA\n41\n25\n\n\nA\n39\n24\n\n\nA\n42\n25\n\n\nA\n49\n32\n\n\n\n\n\n\noptions(contrasts = c(\"contr.sum\", \"contr.poly\"))"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#filament-strength-anova-model",
     "href": "2-slides/12.1-exp-and-obs.html#filament-strength-anova-model",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "One-Way ANOVA: not adjusting for filament diameter\n\n\n\nanova.mod &lt;- lm(Strength ~ Machine, data = fiber_dat)\n\nanova(anova.mod)\n\nAnalysis of Variance Table\n\nResponse: Strength\n          Df Sum Sq Mean Sq F value  Pr(&gt;F)  \nMachine    2  140.4  70.200  4.0893 0.04423 *\nResiduals 12  206.0  17.167                  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\n\n\n\nsummary(anova.mod)\n\n\nCall:\nlm(formula = Strength ~ Machine, data = fiber_dat)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n  -5.4   -2.8   -0.4    1.4    7.6 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)   40.200      1.070  37.578 8.11e-14 ***\nMachine1       1.200      1.513   0.793   0.4431    \nMachine2       3.000      1.513   1.983   0.0707 .  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 4.143 on 12 degrees of freedom\nMultiple R-squared:  0.4053,    Adjusted R-squared:  0.3062 \nF-statistic: 4.089 on 2 and 12 DF,  p-value: 0.04423"
+    "section": "Filament Strength: ANOVA Model",
+    "text": "Filament Strength: ANOVA Model\nOne-Way ANOVA: not adjusting for filament diameter\n\n\n\nanova.mod &lt;- lm(Strength ~ Machine, data = fiber_dat)\n\nanova(anova.mod)\n\nAnalysis of Variance Table\n\nResponse: Strength\n          Df Sum Sq Mean Sq F value  Pr(&gt;F)  \nMachine    2  140.4  70.200  4.0893 0.04423 *\nResiduals 12  206.0  17.167                  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\n\n\n\nsummary(anova.mod)\n\n\nCall:\nlm(formula = Strength ~ Machine, data = fiber_dat)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n  -5.4   -2.8   -0.4    1.4    7.6 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)   40.200      1.070  37.578 8.11e-14 ***\nMachine1       1.200      1.513   0.793   0.4431    \nMachine2       3.000      1.513   1.983   0.0707 .  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 4.143 on 12 degrees of freedom\nMultiple R-squared:  0.4053,    Adjusted R-squared:  0.3062 \nF-statistic: 4.089 on 2 and 12 DF,  p-value: 0.04423"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#filament-strength-ancova-model",
     "href": "2-slides/12.1-exp-and-obs.html#filament-strength-ancova-model",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Simple One-Way ANCOVA: adjusting for filament diameter\n\n\n\nadj.mod &lt;- lm(Strength ~ Machine + Diameter, data = fiber_dat)\n\n\nanova(adj.mod)\n\nAnalysis of Variance Table\n\nResponse: Strength\n          Df  Sum Sq Mean Sq F value    Pr(&gt;F)    \nMachine    2 140.400  70.200  27.593 5.170e-05 ***\nDiameter   1 178.014 178.014  69.969 4.264e-06 ***\nResiduals 11  27.986   2.544                      \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\n\n\n\nsummary(adj.mod)\n\n\nCall:\nlm(formula = Strength ~ Machine + Diameter, data = fiber_dat)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-2.0160 -0.9586 -0.3841  0.9518  2.8920 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)  17.1771     2.7830   6.172 6.99e-05 ***\nMachine1      0.1824     0.5950   0.307    0.765    \nMachine2      1.2192     0.6201   1.966    0.075 .  \nDiameter      0.9540     0.1140   8.365 4.26e-06 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.595 on 11 degrees of freedom\nMultiple R-squared:  0.9192,    Adjusted R-squared:  0.8972 \nF-statistic: 41.72 on 3 and 11 DF,  p-value: 2.665e-06"
+    "section": "Filament Strength: ANCOVA Model",
+    "text": "Filament Strength: ANCOVA Model\nSimple One-Way ANCOVA: adjusting for filament diameter\n\n\n\nadj.mod &lt;- lm(Strength ~ Machine + Diameter, data = fiber_dat)\n\n\nanova(adj.mod)\n\nAnalysis of Variance Table\n\nResponse: Strength\n          Df  Sum Sq Mean Sq F value    Pr(&gt;F)    \nMachine    2 140.400  70.200  27.593 5.170e-05 ***\nDiameter   1 178.014 178.014  69.969 4.264e-06 ***\nResiduals 11  27.986   2.544                      \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\n\n\n\nsummary(adj.mod)\n\n\nCall:\nlm(formula = Strength ~ Machine + Diameter, data = fiber_dat)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-2.0160 -0.9586 -0.3841  0.9518  2.8920 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)  17.1771     2.7830   6.172 6.99e-05 ***\nMachine1      0.1824     0.5950   0.307    0.765    \nMachine2      1.2192     0.6201   1.966    0.075 .  \nDiameter      0.9540     0.1140   8.365 4.26e-06 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.595 on 11 degrees of freedom\nMultiple R-squared:  0.9192,    Adjusted R-squared:  0.8972 \nF-statistic: 41.72 on 3 and 11 DF,  p-value: 2.665e-06"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#least-square-means",
     "href": "2-slides/12.1-exp-and-obs.html#least-square-means",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Non-adjusted Treatment Means\n\nemmeans(anova.mod, ~ Machine)\n\n Machine emmean   SE df lower.CL upper.CL\n A         41.4 1.85 12     37.4     45.4\n B         43.2 1.85 12     39.2     47.2\n C         36.0 1.85 12     32.0     40.0\n\nConfidence level used: 0.95 \n\n\n\nCovariate-adjusted Treatment Means\n\nemmeans(adj.mod, ~ Machine)\n\n Machine emmean    SE df lower.CL upper.CL\n A         40.4 0.724 11     38.8     42.0\n B         41.4 0.744 11     39.8     43.1\n C         38.8 0.788 11     37.1     40.5\n\nConfidence level used: 0.95"
+    "section": "Least Square Means",
+    "text": "Least Square Means\n\n\nNon-adjusted Treatment Means\n\nemmeans(anova.mod, ~ Machine)\n\n Machine emmean   SE df lower.CL upper.CL\n A         41.4 1.85 12     37.4     45.4\n B         43.2 1.85 12     39.2     47.2\n C         36.0 1.85 12     32.0     40.0\n\nConfidence level used: 0.95 \n\n\n\nCovariate-adjusted Treatment Means\n\nemmeans(adj.mod, ~ Machine)\n\n Machine emmean    SE df lower.CL upper.CL\n A         40.4 0.724 11     38.8     42.0\n B         41.4 0.744 11     39.8     43.1\n C         38.8 0.788 11     37.1     40.5\n\nConfidence level used: 0.95"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#hypothesis-testing-for-ancova-in-r",
     "href": "2-slides/12.1-exp-and-obs.html#hypothesis-testing-for-ancova-in-r",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "\\(F\\)-ratio test:\n\nnotreat.mod &lt;- lm(Strength ~ Diameter, data = fiber_dat)\n\n\nanova(notreat.mod, adj.mod)\n\nAnalysis of Variance Table\n\nModel 1: Strength ~ Diameter\nModel 2: Strength ~ Machine + Diameter\n  Res.Df    RSS Df Sum of Sq      F Pr(&gt;F)\n1     13 41.270                           \n2     11 27.986  2    13.284 2.6106 0.1181"
+    "section": "Hypothesis Testing for ANCOVA in R",
+    "text": "Hypothesis Testing for ANCOVA in R\n\\(F\\)-ratio test:\n\nnotreat.mod &lt;- lm(Strength ~ Diameter, data = fiber_dat)\n\n\nanova(notreat.mod, adj.mod)\n\nAnalysis of Variance Table\n\nModel 1: Strength ~ Diameter\nModel 2: Strength ~ Machine + Diameter\n  Res.Df    RSS Df Sum of Sq      F Pr(&gt;F)\n1     13 41.270                           \n2     11 27.986  2    13.284 2.6106 0.1181"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#filament-strength-ancova-model-1",
     "href": "2-slides/12.1-exp-and-obs.html#filament-strength-ancova-model-1",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Code\nfiber_dat |&gt; \n  ggplot(aes(x = Machine, y = Strength, color = Machine)) +\n  geom_point(size = 4)\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nfiber_dat |&gt; \n  ggplot(aes(x = Diameter, y = Strength, color = Machine)) +\n  geom_point(size = 4) +\n  geom_parallel_slopes(se = F)"
+    "section": "Filament Strength: ANCOVA Model",
+    "text": "Filament Strength: ANCOVA Model\n\n\n\n\nCode\nfiber_dat |&gt; \n  ggplot(aes(x = Machine, y = Strength, color = Machine)) +\n  geom_point(size = 4)\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nfiber_dat |&gt; \n  ggplot(aes(x = Diameter, y = Strength, color = Machine)) +\n  geom_point(size = 4) +\n  geom_parallel_slopes(se = F)"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-experiments-vs.-observational-studies",
     "href": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-experiments-vs.-observational-studies",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Randomized experiments: purpose is to increase precision\n\ndesign means on average (in the long run), covariates are balanced between treatment groups\ndecreases within treatment group variation in analysis\n\nObservational studies: purpose is to decrease bias\n\nadjust for confounding variables\nanalysis accounts for imbalanced covariates between treatment groups"
+    "section": "Covariate Adjustment – Experiments vs. Observational Studies",
+    "text": "Covariate Adjustment – Experiments vs. Observational Studies\n\nRandomized experiments: purpose is to increase precision\n\ndesign means on average (in the long run), covariates are balanced between treatment groups\ndecreases within treatment group variation in analysis\n\nObservational studies: purpose is to decrease bias\n\nadjust for confounding variables\nanalysis accounts for imbalanced covariates between treatment groups"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-with-observational-studies",
     "href": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-with-observational-studies",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Zhao, Vodicka, Sram and Hemminki (2000) investigated impact of 1,3-butadiene exposure on DNA in 26 men working at a chemical plant in the Czech Republic.\n\nReponse: DNA adduct N-1-THB-Ade (adducts per \\(10^9\\) nucleotides)\nCovariages: Age, smoker, and cigarettes per day\n\n\n\n\n\n\ngroup\nage\nsmoking\ncigarettes_day\nn_1_thb_ade\n\n\n\n\nExposed\n57\nsmoker\n15\n0.3\n\n\nExposed\n50\nsmoker\n20\n0.5\n\n\nExposed\n28\nsmoker\n15\n1.0"
+    "section": "Covariate Adjustment with Observational Studies",
+    "text": "Covariate Adjustment with Observational Studies\n\nZhao, Vodicka, Sram and Hemminki (2000) investigated impact of 1,3-butadiene exposure on DNA in 26 men working at a chemical plant in the Czech Republic.\n\nReponse: DNA adduct N-1-THB-Ade (adducts per \\(10^9\\) nucleotides)\nCovariages: Age, smoker, and cigarettes per day\n\n\n\n\n\n\ngroup\nage\nsmoking\ncigarettes_day\nn_1_thb_ade\n\n\n\n\nExposed\n57\nsmoker\n15\n0.3\n\n\nExposed\n50\nsmoker\n20\n0.5\n\n\nExposed\n28\nsmoker\n15\n1.0"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-just-the-beginning",
     "href": "2-slides/12.1-exp-and-obs.html#covariate-adjustment-just-the-beginning",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "We have only covered the most basic covariate adjustment method & model\nFor more complicated cases, read more!"
+    "section": "Covariate Adjustment – Just the Beginning",
+    "text": "Covariate Adjustment – Just the Beginning\n\nWe have only covered the most basic covariate adjustment method & model\nFor more complicated cases, read more!"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#parallels-between-experimental-and-survey-designs",
     "href": "2-slides/12.1-exp-and-obs.html#parallels-between-experimental-and-survey-designs",
     "title": "Module 12: Putting it All Together",
     "section": "Parallels between Experimental and Survey Designs",
-    "text": "Parallels between Experimental and Survey Designs\n\n\nExperimental Design\n\nCRD\nBlocked\n\nRCBD\nGeneralized Blocked\nLatin-squares\n\n\n\nSampling Design\n\nSRS\nStratified Random Sampling\n\n\n\n\n\n\n\n\n\nTipONE experimental or sampling unit\n\n\n\nFor these designs, there is a single experimental or sampling unit and one round of randomization or sampling"
+    "text": "Parallels between Experimental and Survey Designs\n\n\nExperimental Design\n\nCRD\nBlocked\n\nRCBD\nGeneralized Blocked\nLatin-squares\n\n\n\nSampling Design\n\nSRS\nStratified Random Sampling\n\n\n\n\n\n\n\n\nONE experimental or sampling unit\n\n\nFor these designs, there is a single experimental or sampling unit and one round of randomization or sampling"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#split-plot-experimental-design",
@@ -9223,8 +9223,8 @@
     "objectID": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure",
     "href": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "15 exposed men + 11 men who worked at the same company, in a different unit (control)\nThe N-1-THB-Ade levels were very right skewed, so use the natural log as the outcome\n\n\n\n\n\n\n\n\n\n\n\n\nsimple_mod &lt;- lm(log(n_1_thb_ade) ~ group, data = dna_dat)\nsummary(simple_mod)\n\n\nCall:\nlm(formula = log(n_1_thb_ade) ~ group, data = dna_dat)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-2.4844 -1.0803 -0.3961  1.0899  3.0371 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)  -0.5202     0.3129  -1.663   0.1094  \ngroup1       -0.7020     0.3129  -2.244   0.0344 *\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.576 on 24 degrees of freedom\nMultiple R-squared:  0.1734,    Adjusted R-squared:  0.1389 \nF-statistic: 5.033 on 1 and 24 DF,  p-value: 0.03436"
+    "section": "Example: Chemical Exposure",
+    "text": "Example: Chemical Exposure\n\n\n\n15 exposed men + 11 men who worked at the same company, in a different unit (control)\nThe N-1-THB-Ade levels were very right skewed, so use the natural log as the outcome\n\n\n\n\n\n\n\n\n\n\n\n\nsimple_mod &lt;- lm(log(n_1_thb_ade) ~ group, data = dna_dat)\nsummary(simple_mod)\n\n\nCall:\nlm(formula = log(n_1_thb_ade) ~ group, data = dna_dat)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-2.4844 -1.0803 -0.3961  1.0899  3.0371 \n\nCoefficients:\n            Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)  -0.5202     0.3129  -1.663   0.1094  \ngroup1       -0.7020     0.3129  -2.244   0.0344 *\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.576 on 24 degrees of freedom\nMultiple R-squared:  0.1734,    Adjusted R-squared:  0.1389 \nF-statistic: 5.033 on 1 and 24 DF,  p-value: 0.03436"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure-1",
@@ -9237,15 +9237,15 @@
     "objectID": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure---confounders",
     "href": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure---confounders",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "Group\nMean Log Resp.\nMean Cig.\n% Smoke\nMean Age\n\n\n\n\nControl\n-1.22\n5.91\n0.36\n43.18\n\n\nExposed\n0.18\n8.80\n0.53\n43.87\n\n\n\n\n\n\nKey information: 1,3-butadiene is contained in cigarette smoke\nDo we trust the results that the chemical exposure led to increased N -1-THB-Ade yet?"
+    "section": "Example: Chemical Exposure - Confounders",
+    "text": "Example: Chemical Exposure - Confounders\n\n\n\n\n\nGroup\nMean Log Resp.\nMean Cig.\n% Smoke\nMean Age\n\n\n\n\nControl\n-1.22\n5.91\n0.36\n43.18\n\n\nExposed\n0.18\n8.80\n0.53\n43.87\n\n\n\n\n\n\nKey information: 1,3-butadiene is contained in cigarette smoke\nDo we trust the results that the chemical exposure led to increased N -1-THB-Ade yet?"
   },
   {
     "objectID": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure---adjusted-analysis",
     "href": "2-slides/12.1-exp-and-obs.html#example-chemical-exposure---adjusted-analysis",
     "title": "Module 12: Putting it All Together",
-    "section": "",
-    "text": "adj_mod &lt;- lm(log(n_1_thb_ade) ~ group + cigarettes_day, data = dna_dat)\n\nsummary(adj_mod)\n\n\nCall:\nlm(formula = log(n_1_thb_ade) ~ group + cigarettes_day, data = dna_dat)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n-2.396 -1.096 -0.523  1.133  3.125 \n\nCoefficients:\n               Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)    -0.59407    0.38967  -1.525   0.1410  \ngroup1         -0.68750    0.32190  -2.136   0.0436 *\ncigarettes_day  0.01004    0.03045   0.330   0.7446  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.607 on 23 degrees of freedom\nMultiple R-squared:  0.1773,    Adjusted R-squared:  0.1057 \nF-statistic: 2.478 on 2 and 23 DF,  p-value: 0.1061"
+    "section": "Example: Chemical Exposure - Adjusted Analysis",
+    "text": "Example: Chemical Exposure - Adjusted Analysis\n\nadj_mod &lt;- lm(log(n_1_thb_ade) ~ group + cigarettes_day, data = dna_dat)\n\nsummary(adj_mod)\n\n\nCall:\nlm(formula = log(n_1_thb_ade) ~ group + cigarettes_day, data = dna_dat)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n-2.396 -1.096 -0.523  1.133  3.125 \n\nCoefficients:\n               Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)    -0.59407    0.38967  -1.525   0.1410  \ngroup1         -0.68750    0.32190  -2.136   0.0436 *\ncigarettes_day  0.01004    0.03045   0.330   0.7446  \n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.607 on 23 degrees of freedom\nMultiple R-squared:  0.1773,    Adjusted R-squared:  0.1057 \nF-statistic: 2.478 on 2 and 23 DF,  p-value: 0.1061"
   },
   {
     "objectID": "1-prep/12.1-prep.html",
